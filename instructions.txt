@@ -1,0 +1,19 @@
+Quiero que aproveches al máximo el sistema de postulaciones de Shortlist.
+
+Revisa su README y la documentación de las herramientas send_application y answer_questions.
+
+No quiero desarrollar nuestro propio sistema de llenado de formularios si Shortlist ya lo proporciona.
+
+Implementa la integración para que Nicholas Job Agent:
+
+1. Envíe a Shortlist las vacantes aprobadas.
+2. Utilice el CV y perfil profesional almacenados en la cuenta de Nicholas.
+3. Permita que Shortlist complete automáticamente los formularios.
+4. Detecte postulaciones que queden en estado needs_input.
+5. Recupere las preguntas pendientes y permita responderlas con información confirmada de Nicholas.
+6. Continúe las postulaciones cuando las respuestas estén disponibles.
+7. Registre los resultados y errores.
+
+Antes de implementar, verifica qué hace realmente cada herramienta y cuáles son sus parámetros.
+
+No inventes capacidades ni envíes solicitudes reales durante las pruebas. Conserva la aprobación individual de Nicholas.

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+
+# Credenciales
+.env
+.env.*
+!.env.example
+
+# Datos personales y resultados (contienen documento, contacto y búsquedas de Nicholas)
+data/nicholas-profile.json
+data/jobs.json
+data/.search.lock
+data/.shortlist-oauth.json
+data/.safety-check.json
+data/confirmed-answers.json
+reports/
+logs/
+*.tmp
+intructions.txt/
